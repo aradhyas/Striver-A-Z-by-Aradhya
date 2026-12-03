@@ -1,0 +1,17 @@
+class Solution:
+    def reverseString(self, s: list[str]) -> None:
+        """
+        Do not return anything, modify s in-place instead.
+        """
+        i = 0
+        j = len(s)-1
+
+        temp = ''
+        while i<j:
+            temp = s[j] 
+            s[j] = s[i]
+            s[i] = temp
+            i+=1
+            j-=1
+        
+        return s
